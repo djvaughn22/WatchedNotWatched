@@ -21,5 +21,6 @@ Personal watch list for movies and TV: search, mark Watched or Want to Watch, ad
 - We keep discretion over what we ourselves create, publish, endorse or accept as commissioned work. Say that plainly when it matters; never as a screen on users or their ideas.
 - Christian identity shows in actions, generosity, honesty, integrity and how people are treated, not in repeated declarations.
 - CrossHeartPray and TheDJCares stay explicitly Christian ministries with Scripture integrity protected. Every other product explains what it does in simple, natural language. No company philosophy forced into products, no sermons on general-purpose pages.
+- Welcoming everyone does not mean endorsing everything. Our faith guides what WE publish, recommend and promote, not who we welcome. Showing historical or cultural material is not endorsing it; keep its context.
 - Keep legitimate safety, privacy, legal and employer-independence disclaimers.
 - Never reintroduce: "Christian-owned" as a qualifier; "ideas that support or are consistent with our Christian faith"; "never contradict Scripture / mock Jesus / blasphemy" as a test for users or their ideas. Full standard: docs/strategy/COMPANY-PRINCIPLES.md on the owner's computer.
