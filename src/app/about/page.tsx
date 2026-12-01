@@ -9,7 +9,7 @@ export default function AboutPage() {
       <div className="mx-auto max-w-2xl px-4 py-10 sm:px-6">
         <h1 className="text-2xl font-black text-[#e8edf5]">About WatchedNotWatched</h1>
         <p className="mt-3 text-[15px] leading-relaxed text-[#94a3b8]">
-          WatchedNotWatched is a personal record of what you have watched, what you have read, and what comes next.
+          WatchedNotWatched helps you discover and organize movies, television shows and books: a personal record of what you have watched, what you have read, and what comes next.
           Search a title, mark it Watched or Read, add your take, and keep going.
         </p>
 

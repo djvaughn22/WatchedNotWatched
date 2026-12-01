@@ -13,3 +13,11 @@ Personal watch list for movies and TV: search, mark Watched or Want to Watch, ad
 - ☀️/🌙 family toggle (`om-theme`) lives in the bar; pages that compute JS colors follow the `om-theme` window event.
 - **Copy style:** DJ's words. Short, plain, human. Never wordy or AI-sounding.
 - **Deploys:** push to `main` = production deploy (Vercel). Batch related edits into one commit.
+
+## Company principles (owner, Nov 30 2026, permanent)
+
+- Jesus Christ comes first. Open Mirror LLC is Christian-owned. Everyone is welcome, regardless of their beliefs.
+- Welcome ideas, projects and business opportunities that support or do not contradict our Christian faith; products need not be explicitly Christian.
+- Never knowingly create or promote content that contradicts Scripture, mocks Jesus Christ or promotes blasphemy.
+- Express faith naturally: no repetitive religious branding, defensive language or corporate filler.
+- The full company position lives on openmirrorllc.com (About, Work with us, contact). Do not paste it onto product sites: each page says what the product does first and names Open Mirror LLC quietly and accurately.
