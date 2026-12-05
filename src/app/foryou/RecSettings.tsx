@@ -39,7 +39,7 @@ export default function RecSettings({
       </summary>
       <div className="space-y-4 px-4 pb-4">
         <div>
-          <h3 className="mb-1.5 text-xs font-black uppercase tracking-widest text-[#64748b]">Movies or series</h3>
+          <h3 className="mb-1.5 text-xs font-black uppercase tracking-widest text-[#7c8ba1]">Movies or series</h3>
           <div className="flex flex-wrap gap-1.5" role="group" aria-label="Movies or series">
             {(
               [
@@ -56,7 +56,7 @@ export default function RecSettings({
         </div>
 
         <div>
-          <h3 className="mb-1.5 text-xs font-black uppercase tracking-widest text-[#64748b]">Mood</h3>
+          <h3 className="mb-1.5 text-xs font-black uppercase tracking-widest text-[#7c8ba1]">Mood</h3>
           <div className="flex flex-wrap gap-1.5" role="group" aria-label="Mood">
             {TONES.map((t) => (
               <button key={t} onClick={() => toggleTone(t)} aria-pressed={prefs.tones.includes(t)} className={CHIP(prefs.tones.includes(t))}>
@@ -67,7 +67,7 @@ export default function RecSettings({
         </div>
 
         <div>
-          <h3 className="mb-1.5 text-xs font-black uppercase tracking-widest text-[#64748b]">Content comfort</h3>
+          <h3 className="mb-1.5 text-xs font-black uppercase tracking-widest text-[#7c8ba1]">Content comfort</h3>
           <div className="flex flex-wrap gap-1.5" role="group" aria-label="Content comfort">
             {(
               [
@@ -89,7 +89,7 @@ export default function RecSettings({
         </div>
 
         <div>
-          <h3 className="mb-1.5 text-xs font-black uppercase tracking-widest text-[#64748b]">Quick Watch time budget</h3>
+          <h3 className="mb-1.5 text-xs font-black uppercase tracking-widest text-[#7c8ba1]">Quick Watch time budget</h3>
           <div className="flex flex-wrap gap-1.5" role="group" aria-label="Quick Watch time budget">
             {RUNTIMES.map((r) => (
               <button
@@ -125,7 +125,7 @@ export default function RecSettings({
               Clear preferences
             </button>
           </div>
-          <p className="mt-1.5 text-[11px] text-[#64748b]">
+          <p className="mt-1.5 text-[11px] text-[#7c8ba1]">
             Reset clears dismissed titles and stored feedback from this device; cleared titles can be recommended again.
           </p>
         </div>

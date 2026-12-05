@@ -23,7 +23,7 @@ function Placeholder({ title, author, className }: { title: string; author?: str
         {initials(title)}
       </span>
       <span className="line-clamp-3 text-xs font-bold leading-snug text-[#e8edf5]">{title}</span>
-      {author && <span className="line-clamp-1 text-[10px] text-[#64748b]">{author}</span>}
+      {author && <span className="line-clamp-1 text-[10px] text-[#7c8ba1]">{author}</span>}
     </div>
   );
 }

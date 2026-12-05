@@ -100,7 +100,7 @@ export default function RecommendationCard({
               Streaming on <span className="text-[#e8edf5]">{item.providers.join(", ")}</span>
             </p>
           )}
-          {item.because && <p className="mt-1 text-[11px] text-[#64748b]">Because you liked {item.because}</p>}
+          {item.because && <p className="mt-1 text-[11px] text-[#7c8ba1]">Because you liked {item.because}</p>}
         </div>
       </div>
 
@@ -122,7 +122,7 @@ export default function RecommendationCard({
             <dl className="space-y-1 px-3 pb-2 text-xs">
               {GUIDE_LABELS.map(([key, label]) => (
                 <div key={key} className="flex gap-2">
-                  <dt className="w-32 shrink-0 font-bold text-[#64748b]">{label}</dt>
+                  <dt className="w-32 shrink-0 font-bold text-[#7c8ba1]">{label}</dt>
                   <dd className="text-[#94a3b8]">{item.contentGuide![key]}</dd>
                 </div>
               ))}
@@ -178,7 +178,7 @@ export default function RecommendationCard({
               ))}
               <button
                 onClick={() => setPicking(false)}
-                className="min-h-9 rounded-full px-3 text-xs font-bold text-[#64748b] hover:text-[#e8edf5]"
+                className="min-h-9 rounded-full px-3 text-xs font-bold text-[#7c8ba1] hover:text-[#e8edf5]"
               >
                 Cancel
               </button>

@@ -149,10 +149,10 @@ function LibrarySetupCard({ book }: { book: { isbn?: string; title: string; crea
                 </button>
               </div>
               <div className="mt-3 flex gap-4">
-                <button onClick={() => setEditing(true)} className="text-xs font-semibold text-[#64748b] hover:text-[#94a3b8]">
+                <button onClick={() => setEditing(true)} className="text-xs font-semibold text-[#7c8ba1] hover:text-[#94a3b8]">
                   Change my library
                 </button>
-                <button onClick={reset} className="text-xs font-semibold text-[#64748b] hover:text-[#94a3b8]">
+                <button onClick={reset} className="text-xs font-semibold text-[#7c8ba1] hover:text-[#94a3b8]">
                   Remove my library
                 </button>
               </div>
@@ -186,7 +186,7 @@ function LibrarySetupCard({ book }: { book: { isbn?: string; title: string; crea
               value={label}
               onChange={(e) => setLabel(e.target.value)}
               placeholder="Library name (e.g. Chicago Public Library)"
-              className="w-full rounded-lg border border-[#26324c] bg-[#0b1220] px-3 py-2 text-sm text-[#e8edf5] outline-none placeholder:text-[#64748b] focus:border-[#22D3EE]"
+              className="w-full rounded-lg border border-[#26324c] bg-[#0b1220] px-3 py-2 text-sm text-[#e8edf5] outline-none placeholder:text-[#7c8ba1] focus:border-[#22D3EE]"
             />
             <input
               type="url"
@@ -196,19 +196,19 @@ function LibrarySetupCard({ book }: { book: { isbn?: string; title: string; crea
                 setUrlError("");
               }}
               placeholder="Paste your library's OverDrive/Libby collection link"
-              className="w-full rounded-lg border border-[#26324c] bg-[#0b1220] px-3 py-2 text-sm text-[#e8edf5] outline-none placeholder:text-[#64748b] focus:border-[#22D3EE]"
+              className="w-full rounded-lg border border-[#26324c] bg-[#0b1220] px-3 py-2 text-sm text-[#e8edf5] outline-none placeholder:text-[#7c8ba1] focus:border-[#22D3EE]"
             />
             {urlError && <p className="text-xs text-[#f87171]">{urlError}</p>}
             <button onClick={save} disabled={!url.trim()} className="min-h-11 w-full rounded-xl bg-[#22D3EE] px-4 text-sm font-black text-[#06131a] disabled:opacity-40">
               Save my library
             </button>
-            <p className="text-[10px] leading-relaxed text-[#64748b]">
+            <p className="text-[10px] leading-relaxed text-[#7c8ba1]">
               We only save this link on this device. We never ask for your library card number, PIN, password, or borrowing history —
               Libby handles all of that itself, directly with your library.
             </p>
           </div>
           {editing && (
-            <button onClick={reset} className="mt-2 text-xs font-semibold text-[#64748b] hover:text-[#94a3b8]">
+            <button onClick={reset} className="mt-2 text-xs font-semibold text-[#7c8ba1] hover:text-[#94a3b8]">
               Remove saved library
             </button>
           )}
@@ -271,7 +271,7 @@ export default function BookActions({
           <span>🎧 {audible.label}</span>
           <span>→</span>
         </a>
-        <p className="mt-3 text-[10px] leading-relaxed text-[#64748b]">{AMAZON_DISCLOSURE}</p>
+        <p className="mt-3 text-[10px] leading-relaxed text-[#7c8ba1]">{AMAZON_DISCLOSURE}</p>
       </div>
     </section>
   );

@@ -67,7 +67,7 @@ export default function EmailSignup() {
         </p>
       ) : (
         <>
-          <p className="mt-1 text-xs text-[#64748b]">
+          <p className="mt-1 text-xs text-[#7c8ba1]">
             One email when something new ships. No spam, unsubscribe anytime.
           </p>
           <form onSubmit={submit} className="mt-2.5 flex gap-2">

@@ -214,13 +214,13 @@ export default function SearchExperience({
           }}
           placeholder={copy.searchPlaceholder}
           aria-label={copy.searchAriaLabel}
-          className="w-full rounded-full border border-[#26324c] bg-[#141d2e] px-5 py-3.5 text-base text-[#e8edf5] outline-none placeholder:text-[#64748b] focus:border-[#22D3EE]"
+          className="w-full rounded-full border border-[#26324c] bg-[#141d2e] px-5 py-3.5 text-base text-[#e8edf5] outline-none placeholder:text-[#7c8ba1] focus:border-[#22D3EE]"
         />
         {query.length > 0 && (
           <button
             onClick={nextTitle}
             aria-label="Clear search"
-            className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full px-2 py-1 text-sm font-bold text-[#64748b] hover:text-[#e8edf5]"
+            className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full px-2 py-1 text-sm font-bold text-[#7c8ba1] hover:text-[#e8edf5]"
           >
             ✕
           </button>
@@ -241,7 +241,7 @@ export default function SearchExperience({
                 {r}
               </button>
             ))}
-            <button onClick={clearRecent} className="text-xs text-[#64748b] underline">Clear</button>
+            <button onClick={clearRecent} className="text-xs text-[#7c8ba1] underline">Clear</button>
           </>
         )}
       </div>

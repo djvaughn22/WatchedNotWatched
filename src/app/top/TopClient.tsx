@@ -200,7 +200,7 @@ export default function TopClient() {
               aria-label={`Watched ${watched.length}, to watch ${toWatch.length}`}>
               <div style={{ width: `${(watched.length / items.length) * 100}%`, backgroundColor: LIKED }} />
             </div>
-            <p className="mt-1.5 text-[11px] text-[#64748b]">
+            <p className="mt-1.5 text-[11px] text-[#7c8ba1]">
               <span className="font-bold" style={{ color: LIKED }}>👍 {likedRows.length}</span>
               {" · "}
               <span className="font-bold" style={{ color: NOT_LIKED }}>👎 {notLikedRows.length}</span>
@@ -284,7 +284,7 @@ export default function TopClient() {
                             <button
                               onClick={() => probNot(it)}
                               aria-pressed={isProbNot}
-                              className="text-[10px] font-semibold text-[#64748b] hover:text-[#e8edf5]"
+                              className="text-[10px] font-semibold text-[#7c8ba1] hover:text-[#e8edf5]"
                             >
                               {isProbNot ? "Prob not ✓ (tap to undo)" : "Prob not watching"}
                             </button>
@@ -340,14 +340,14 @@ export default function TopClient() {
                   </ul>
                 </section>
               )}
-              <p className="px-1 text-[11px] leading-relaxed text-[#64748b]">
+              <p className="px-1 text-[11px] leading-relaxed text-[#7c8ba1]">
                 Thumbs feed your <Link href="/foryou" className="text-[#22D3EE] hover:underline">For You picks</Link>.
                 👍 = Liked it, 👎 = Not for me in your <Link href="/library" className="text-[#22D3EE] hover:underline">library</Link>.
               </p>
             </div>
           </div>
 
-          <p className="mt-4 text-[11px] text-[#64748b]">
+          <p className="mt-4 text-[11px] text-[#7c8ba1]">
             Ranked by TMDB user ratings. Tap 👍 or 👎, or drag a poster into a column.
           </p>
         </>
@@ -392,7 +392,7 @@ function DropColumn({
         {label} ({rows.length})
       </p>
       {rows.length === 0 ? (
-        <p className="px-1 pb-2 text-[11px] text-[#64748b]">Drop posters here</p>
+        <p className="px-1 pb-2 text-[11px] text-[#7c8ba1]">Drop posters here</p>
       ) : (
         <ul className="space-y-1.5">
           {rows.map(({ it, rank }) => (
@@ -420,7 +420,7 @@ function WatchedRow({ it, rank, unsort, children }: {
 }) {
   return (
     <li className="flex items-center gap-2 rounded-lg bg-[#141d2e] p-1.5">
-      <span className="w-7 shrink-0 text-center text-[10px] font-black text-[#64748b]">#{rank}</span>
+      <span className="w-7 shrink-0 text-center text-[10px] font-black text-[#7c8ba1]">#{rank}</span>
       <div className="h-10 w-7 shrink-0 overflow-hidden rounded bg-[#0b1220]">
         {it.posterUrl && (
           // eslint-disable-next-line @next/next/no-img-element
@@ -436,7 +436,7 @@ function WatchedRow({ it, rank, unsort, children }: {
       <button
         onClick={unsort}
         aria-label={`Unsort ${it.title}`}
-        className="shrink-0 rounded-full px-1.5 text-sm text-[#64748b] hover:text-[#e8edf5]"
+        className="shrink-0 rounded-full px-1.5 text-sm text-[#7c8ba1] hover:text-[#e8edf5]"
       >
         ✕
       </button>

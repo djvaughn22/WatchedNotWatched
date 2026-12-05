@@ -266,7 +266,7 @@ export default function LibraryClient() {
         <button onClick={() => doImage("square")} className="rounded-full border border-[#26324c] px-3 py-1.5 font-semibold text-[#94a3b8] hover:text-[#e8edf5]">Square image</button>
         <button onClick={() => doImage("portrait")} className="rounded-full border border-[#26324c] px-3 py-1.5 font-semibold text-[#94a3b8] hover:text-[#e8edf5]">Portrait image</button>
       </div>
-      <p className="mt-2 text-xs text-[#64748b]">Saved on this device. Export a backup anytime.</p>
+      <p className="mt-2 text-xs text-[#7c8ba1]">Saved on this device. Export a backup anytime.</p>
 
       {/* Bulk action bar */}
       {selecting && selected.size > 0 && (
@@ -322,7 +322,7 @@ export default function LibraryClient() {
                 <p className="text-xs text-[#94a3b8]">
                   {mediaTypeLabel(e.mediaType)}{e.releaseYear ? ` · ${e.releaseYear}` : ""}
                 </p>
-                {e.creators && e.creators.length > 0 && <p className="truncate text-xs text-[#64748b]">{e.creators.join(", ")}</p>}
+                {e.creators && e.creators.length > 0 && <p className="truncate text-xs text-[#7c8ba1]">{e.creators.join(", ")}</p>}
                 <div className="mt-1 flex flex-wrap gap-1.5">
                   <span className={`rounded-full border px-2 py-0.5 text-[10px] font-bold ${e.status === "watched" ? "border-[#22D3EE] text-[#22D3EE]" : e.status === "want_to_watch" ? "border-[#60A5FA] text-[#60A5FA]" : "border-[#64748B] text-[#94a3b8]"}`}>
                     {statusLabel(e.status, e.mediaType)}

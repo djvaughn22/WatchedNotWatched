@@ -106,7 +106,7 @@ export default function TitleCard({
             {item.releaseYear ? ` · ${item.releaseYear}` : ""}
           </p>
           {item.creators && item.creators.length > 0 && (
-            <p className="truncate text-xs text-[#64748b]">{item.creators.join(", ")}</p>
+            <p className="truncate text-xs text-[#7c8ba1]">{item.creators.join(", ")}</p>
           )}
         </Link>
 
@@ -133,7 +133,7 @@ export default function TitleCard({
               ))}
             </div>
             <div className="flex items-center gap-1" role="group" aria-label={item.mediaType === "book" ? "Read again?" : "Watch again?"}>
-              <span className="text-[10px] font-bold uppercase tracking-wide text-[#64748b]">{item.mediaType === "book" ? "Read again?" : "Again?"}</span>
+              <span className="text-[10px] font-bold uppercase tracking-wide text-[#7c8ba1]">{item.mediaType === "book" ? "Read again?" : "Again?"}</span>
               {AGAINS.map((a) => (
                 <button
                   key={a}

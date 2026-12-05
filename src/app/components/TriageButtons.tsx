@@ -39,7 +39,7 @@ const BUTTONS: Array<{
     status: "prob_not",
     idle: "Prob Not",
     active: "Prob Not ✓",
-    classIdle: "border-[#26324c] text-[#64748b] hover:text-[#94a3b8] hover:bg-[#64748B]/10",
+    classIdle: "border-[#26324c] text-[#7c8ba1] hover:text-[#94a3b8] hover:bg-[#64748B]/10",
     classActive: "border-[#64748B] bg-[#64748B] text-[#06131a]",
   },
 ];

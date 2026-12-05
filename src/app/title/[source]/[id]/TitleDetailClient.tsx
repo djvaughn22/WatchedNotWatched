@@ -221,7 +221,7 @@ export default function TitleDetailClient({ source, id, mediaType }: { source: s
           ) : (
             <div className="flex h-full w-full flex-col items-center justify-center gap-1 p-2 text-center">
               <span className="text-2xl" aria-hidden>🎬</span>
-              <span className="text-[10px] font-semibold text-[#64748b]">No poster</span>
+              <span className="text-[10px] font-semibold text-[#7c8ba1]">No poster</span>
             </div>
           )}
         </div>
@@ -237,7 +237,7 @@ export default function TitleDetailClient({ source, id, mediaType }: { source: s
             <p className="mt-1 text-sm text-[#94a3b8]">by {title.creators.join(", ")}</p>
           )}
           {book && (title.book?.publisher || title.book?.pageCount || title.book?.isbn) && (
-            <p className="mt-1 text-xs text-[#64748b]">
+            <p className="mt-1 text-xs text-[#7c8ba1]">
               {[
                 title.book?.publisher,
                 title.book?.pageCount ? `${title.book.pageCount} pages` : undefined,
@@ -249,7 +249,7 @@ export default function TitleDetailClient({ source, id, mediaType }: { source: s
             </p>
           )}
           {title.genres && title.genres.length > 0 && (
-            <p className="mt-1 text-xs text-[#64748b]">{title.genres.join(" · ")}</p>
+            <p className="mt-1 text-xs text-[#7c8ba1]">{title.genres.join(" · ")}</p>
           )}
           {book && (
             <a
@@ -272,7 +272,7 @@ export default function TitleDetailClient({ source, id, mediaType }: { source: s
           {entry?.status === "watched" && (
             <div className="mt-4 space-y-2">
               <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="My Take">
-                <span className="text-xs font-bold uppercase tracking-wide text-[#64748b]">My Take</span>
+                <span className="text-xs font-bold uppercase tracking-wide text-[#7c8ba1]">My Take</span>
                 {TAKES.map((t) => (
                   <button
                     key={t}
@@ -285,7 +285,7 @@ export default function TitleDetailClient({ source, id, mediaType }: { source: s
                 ))}
               </div>
               <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label={book ? "Read again?" : "Watch again?"}>
-                <span className="text-xs font-bold uppercase tracking-wide text-[#64748b]">{book ? "Read again?" : "Again?"}</span>
+                <span className="text-xs font-bold uppercase tracking-wide text-[#7c8ba1]">{book ? "Read again?" : "Again?"}</span>
                 {AGAINS.map((a) => (
                   <button
                     key={a}
@@ -325,7 +325,7 @@ export default function TitleDetailClient({ source, id, mediaType }: { source: s
           <>
             {groupProviders(title.availability).map(([monetization, providers]) => (
               <div key={monetization} className="mt-3">
-                <p className="text-xs font-bold uppercase tracking-wide text-[#64748b]">{MONETIZATION_LABELS[monetization]}</p>
+                <p className="text-xs font-bold uppercase tracking-wide text-[#7c8ba1]">{MONETIZATION_LABELS[monetization]}</p>
                 <div className="mt-1.5 flex flex-wrap gap-2">
                   {providers.map((a, i) => {
                     const known = a.providerId && PROVIDERS[a.providerId];
@@ -364,7 +364,7 @@ export default function TitleDetailClient({ source, id, mediaType }: { source: s
             </div>
           </>
         )}
-        <p className="mt-3 text-xs text-[#64748b]">
+        <p className="mt-3 text-xs text-[#7c8ba1]">
           {title.updatedAt ? `Checked ${new Date(title.updatedAt).toLocaleDateString()}. ` : ""}
           Availability changes and varies by region; a subscription or purchase may be required. WatchedNotWatched opens the provider — it does not connect your account.
         </p>
@@ -384,7 +384,7 @@ export default function TitleDetailClient({ source, id, mediaType }: { source: s
                 allowFullScreen
               />
             </div>
-            <p className="mt-2 text-xs text-[#64748b]">
+            <p className="mt-2 text-xs text-[#7c8ba1]">
               {trailer.official ? "Official trailer" : "Trailer"} · via YouTube
             </p>
           </>
@@ -417,7 +417,7 @@ export default function TitleDetailClient({ source, id, mediaType }: { source: s
         <section className="mt-8 border-t border-[#26324c] pt-4">
           <ul className="space-y-1">
             {title.attribution.map((a, i) => (
-              <li key={i} className="text-[11px] leading-relaxed text-[#64748b]">
+              <li key={i} className="text-[11px] leading-relaxed text-[#7c8ba1]">
                 {a.url ? (
                   <a href={a.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-[#94a3b8]">{a.text}</a>
                 ) : (

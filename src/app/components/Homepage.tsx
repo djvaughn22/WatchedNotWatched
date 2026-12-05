@@ -122,7 +122,7 @@ export function Homepage() {
 
         <EmailSignup />
 
-        <p className="border-t border-[#26324c] py-6 text-center text-xs leading-relaxed text-[#64748b]">
+        <p className="border-t border-[#26324c] py-6 text-center text-xs leading-relaxed text-[#7c8ba1]">
           {copy.savedFootnote}
         </p>
       </div>
@@ -277,7 +277,7 @@ function HomePicks({ lib, mode }: { lib: ReturnType<typeof useLibrary>; mode: Ap
           </button>
         </div>
       </div>
-      <p className="mt-1 text-xs text-[#64748b]">{personal ? copy.picksPersonalCopy : copy.picksColdStartCopy}</p>
+      <p className="mt-1 text-xs text-[#7c8ba1]">{personal ? copy.picksPersonalCopy : copy.picksColdStartCopy}</p>
 
       {loading && hand.length === 0 ? (
         <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -297,7 +297,7 @@ function HomePicks({ lib, mode }: { lib: ReturnType<typeof useLibrary>; mode: Ap
                 onTake={take}
                 onAgain={again}
               />
-              {p.because && <p className="px-1 text-[10px] text-[#64748b]">Because you liked {p.because}</p>}
+              {p.because && <p className="px-1 text-[10px] text-[#7c8ba1]">Because you liked {p.because}</p>}
             </li>
           ))}
         </ul>

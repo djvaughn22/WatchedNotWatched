@@ -135,7 +135,7 @@ export default function AboutDestinationCard({
         {status}
       </p>
       {card.attribution && (
-        <p className="mt-1 text-xs text-[#64748b]">{card.attribution}</p>
+        <p className="mt-1 text-xs text-[#7c8ba1]">{card.attribution}</p>
       )}
     </section>
   );

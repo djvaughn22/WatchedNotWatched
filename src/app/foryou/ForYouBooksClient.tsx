@@ -156,7 +156,7 @@ export default function ForYouBooksClient() {
               {deck.map((p) => (
                 <li key={p.id} className="flex flex-col gap-1">
                   <TitleCard item={p} entry={entryFor(p.id)} onMark={mark} onClear={remove} onTake={take} onAgain={again} />
-                  {p.because && <p className="px-1 text-[10px] text-[#64748b]">Because you liked {p.because}</p>}
+                  {p.because && <p className="px-1 text-[10px] text-[#7c8ba1]">Because you liked {p.because}</p>}
                 </li>
               ))}
             </ul>
