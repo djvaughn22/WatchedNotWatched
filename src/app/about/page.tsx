@@ -30,11 +30,12 @@ export default function AboutPage() {
         </p>
 
         <p className="mt-6 text-[15px] leading-relaxed text-[#94a3b8]">
-          WatchedNotWatched is an{" "}
-          <a href="https://openmirrorllc.com" className="text-[#22D3EE] hover:underline">
+          We made it so you can remember what you&rsquo;ve watched, read and enjoyed, and discover what to explore next.{" "}
+          Created by{" "}
+          <a href="https://openmirrorllc.com/about-open-mirror" className="text-[#22D3EE] hover:underline">
             Open Mirror LLC
-          </a>{" "}
-          project.
+          </a>
+          .
         </p>
 
         {/* The footer's Contact and Disclaimer links land on these two
